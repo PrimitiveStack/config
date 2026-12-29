@@ -12,9 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup Bun
-        uses: oven-sh/setup-bun@v1
+        uses: oven-sh/setup-bun@v2
         with:
           bun-version: 1.3.8
       - name: Install dependencies
@@ -22,6 +22,6 @@ jobs:
       - name: Lint
         run: bunx oxlint --config oxlint.mjs .
       - name: Format
-        run: bunx oxfmt --check .
+        run: bunx oxfmt --check -c oxfmt.mjs .
       - name: Types
         run: bunx tsc --noEmit -p .

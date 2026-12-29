@@ -14,6 +14,14 @@
         "semantic-release": "^24.0.0",
         "tsdown": "^0.13.0",
       },
+      "peerDependencies": {
+        "@biomejs/biome": ">=2.2.2",
+        "typescript": ">=5.8",
+      },
+      "optionalPeers": [
+        "@biomejs/biome",
+        "typescript",
+      ],
     },
   },
   "packages": {
